@@ -11,24 +11,24 @@ const CONFIG = {
     {
       id: "p1",
       page: "p1.html",
-      name: "المنتج الأول",
+      name: "سليپ",
       price: 3500,
       oldPrice: 0,        // ضع سعرا قديما حقيقيا فقط، أو 0 لإخفائه
       short: "جملة قصيرة تبين الفائدة الرئيسية",
-      images: [],         // مثال: ["p1-1.jpg","p1-2.jpg"]
-      features: ["الميزة الأولى", "الميزة الثانية", "الميزة الثالثة"],
+      images: [Slip2.jpg],         // مثال: ["p1-1.jpg","p1-2.jpg"]
+      features: ["يخليك الثاني"],
       variantLabel: "اللون",
       variants: ["أسود", "أبيض", "بني"]   // اتركها [] إذا لا توجد
     },
     {
       id: "p2",
       page: "p2.html",
-      name: "المنتج الثاني",
+      name: "سليپ جايح",
       price: 2900,
       oldPrice: 0,
       short: "جملة قصيرة تبين الفائدة الرئيسية",
-      images: [],
-      features: ["الميزة الأولى", "الميزة الثانية", "الميزة الثالثة"],
+      images: [slipjpg],
+      features: ["يسرحلك العّلى"],
       variantLabel: "",
       variants: []
     }
