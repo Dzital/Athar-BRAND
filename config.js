@@ -15,7 +15,7 @@ const CONFIG = {
       price: 3500,
       oldPrice: 0,        // ضع سعرا قديما حقيقيا فقط، أو 0 لإخفائه
       short: "جملة قصيرة تبين الفائدة الرئيسية",
-      images: [],         // مثال: ["p1-1.jpg","p1-2.jpg"]
+      images: ["Slip2.jpg"],         // مثال: ["p1-1.jpg","p1-2.jpg"]
       features: ["الميزة الأولى", "الميزة الثانية", "الميزة الثالثة"],
       variantLabel: "اللون",
       variants: ["أسود", "أبيض", "بني"]   // اتركها [] إذا لا توجد
@@ -27,7 +27,7 @@ const CONFIG = {
       price: 2900,
       oldPrice: 0,
       short: "جملة قصيرة تبين الفائدة الرئيسية",
-      images: [],
+      images:["slip.jpg"],
       features: ["الميزة الأولى", "الميزة الثانية", "الميزة الثالثة"],
       variantLabel: "",
       variants: []
